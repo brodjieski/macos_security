@@ -16,6 +16,7 @@ jobs:
     name: pythonlint
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pull-requests: read
     steps:
       - name: Checkout
@@ -49,6 +50,7 @@ jobs:
     name: yamllint
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pull-requests: read
     steps:
       - name: Checkout

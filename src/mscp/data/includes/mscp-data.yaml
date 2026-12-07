@@ -1,8 +1,8 @@
 ---
 mscp:
   version: '2.1'
-  build: 50
-  build_date: '2026-10-22'
+  build: 55
+  build_date: '2026-11-25'
   release_date: '2026-10-22'
   release: '27.0'
 ddm:
@@ -112,10 +112,6 @@ benchmarks:
     description: Nederlandse Maatregelenset Apple Platformen Overheid (NLMAPGOV) Base Settings
   - keyword: nlmapgov_plus
     description: Nederlandse Maatregelenset Apple Platformen Overheid (NLMAPGOV) Plus Settings
-pre_release_benchmarks:
-  macos:
-    27.0:
-      - disa_stig
 versions:
   platforms:
     macos:
